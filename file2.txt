@@ -1,0 +1,5 @@
+Bonjour tout le monde.
+Je suis développeuse Java passionné par Java.
+En tant que dev Android, j’utilise Java tous les jours dans mes projets Java.
+Java est un langage de programmation robuste, et Java est aussi très utilisé dans l’industrie.
+Avec Java, je peux développer des applications Java performantes et évolutives.
